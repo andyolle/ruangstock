@@ -1,0 +1,26 @@
+{
+  "name": "RuangStok - Pemetaan Ruang & Inventaris",
+  "short_name": "RuangStok",
+  "description": "Aplikasi pemetaan ruang barang 2D/3D, perhitungan volume otomatis, pengukuran kamera, dan manajemen inventaris.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%232563eb'/%3E%3Cpath d='M56 72l40-22 40 22v48l-40 22-40-22V72z' fill='none' stroke='%23ffffff' stroke-width='10' stroke-linejoin='round'/%3E%3Cpath d='M56 72l40 22 40-22M96 94v48' fill='none' stroke='%23ffffff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%232563eb'/%3E%3Cpath d='M148 192l108-58 108 58v128l-108 58-108-58V192z' fill='none' stroke='%23ffffff' stroke-width='26' stroke-linejoin='round'/%3E%3Cpath d='M148 192l108 58 108-58M256 250v128' fill='none' stroke='%23ffffff' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
